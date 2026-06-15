@@ -1,0 +1,18 @@
+Redirect gone /vavada-casino/
+Redirect gone /strategische-entscheidungen-im-glucksspiel-ein-blick-auf-trueluck-casino/
+Redirect gone /die-strategische-entscheidungsfindung-im-corgislot-casino-und-glucksspiel/
+Redirect gone /die-strategie-von-pistolo-spieltheorie-im-glucksspiel-verstehen/
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Nëse skedari ose folderi ekziston, përdore direkt
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Drejtoji të gjitha kërkesat te Laravel-i brenda baubora-calculator/public/
+    RewriteRule ^(.*)$ baubora-calculator/public/index.php?$1 [L]
+</IfModule>
+
+# PHP 8.0 për IONOS
+AddHandler x-httpd-php80 .php
